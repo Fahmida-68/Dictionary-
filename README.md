@@ -1,1 +1,1 @@
-# Dictionary-
+# SpeakEasy Dictionary using C-
